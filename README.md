@@ -14,7 +14,8 @@
 <p>Abonado, el historial de conversiones se imprimen en la terminal además de ser guardado en un archivo json.</p>
 <p>Cabe mencionar que las opciones de conversión son los códigos de las monedas de distintos países.</p>
 
-![Conversor](https://github.com/user-attachments/assets/41a647b5-bd7c-4661-af04-0c51b2362983)
+![Conversor](https://github.com/user-attachments/assets/5624832e-5260-4e49-8869-3cd278bba41b)
+
 
 
 <h2 > :open_file_folder: Acceso al Proyecto</h2>
